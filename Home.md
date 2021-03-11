@@ -1,1 +1,2 @@
-See [Getting Started](Getting-Started) for instructions on installation and making your own layouts.
+- See [Getting Started](Getting-Started) for instructions on installation and making your own layouts
+- See [Better HUD API](Better-HUD-API) for instructions on adding support for your existing mod
