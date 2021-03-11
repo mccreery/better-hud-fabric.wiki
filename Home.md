@@ -1,1 +1,1 @@
-Welcome to the better-hud-fabric wiki!
+See [Getting Started](Getting-Started) for instructions on installation and making your own layouts.
